@@ -8,6 +8,12 @@
 
 예를 들어 Chrome의 Prefetch에는 실행 횟수가 766으로 표시됐습니다. 방문한 주소를 확인할 때는 Chrome의 History 데이터베이스에서 `urls` 테이블을, 내려받은 파일을 조사할 때는 `downloads` 테이블을 살펴봤습니다. 실행 횟수만으로 방문 수나 다운로드 수를 판단할 수 없기 때문입니다.
 
+## 분석 자료
+
+[조사 보고서](reports/investigation-report.md) · [프로그램 4종 실행 시각 CSV](results/prefetch-timeline.csv) · [사용 흔적 10건 비교 CSV](results/artifact-comparison.csv)
+
+카카오톡 수신 이미지의 생성 시각은 가장 최근 실행보다 19분 11초 앞섰습니다. [이전 실행과 파일 생성 시각을 대조한 과정](reports/investigation-report.md#카카오톡-기록-대조)을 보고서에 정리했습니다. 두 CSV는 기존 실습 화면과 보고서에서 사후에 정리한 자료입니다.
+
 ## 프로그램별 조사 결과
 
 | 상세 기록 | 확인한 자료 | 해석할 때 주의한 점 |

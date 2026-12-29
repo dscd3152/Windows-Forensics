@@ -1,0 +1,11 @@
+﻿프로그램,조사 자료,관찰 결과,판단 범위,원 보고서 쪽,저장소 내 상세 기록
+Excel,Office Recent · index.dat,Excel과 PowerPoint 문서가 함께 표시됨,목록 전체를 Excel 열람 건수로 집계할 수 없음,9–12,docs/excel.md
+Excel,RecentDocs · .xlsx 및 바로가기,스프레드시트 사용 흔적과 바로가기 속성 확인,실행 두 건과 특정 문서의 일대일 대응은 미확인,9–12,docs/excel.md
+Chrome,History · urls,주소와 제목 확인,내용을 읽었는지 또는 버튼을 눌렀는지 확인 불가,18–19,docs/chrome.md
+Chrome,History · downloads,경로와 전송량 및 상태 필드 확인,다운로드한 프로그램의 실행 여부는 별도 확인 필요,19–20,docs/chrome.md
+Chrome,ChromeCacheView,콘텐츠 유형과 접근 및 생성 시각 확인,웹 리소스가 포함되어 캐시 항목 수와 직접 방문 수는 다를 수 있음,22–24,docs/chrome.md
+카카오톡,Process Monitor · EDB,파일 쓰기와 잠금 및 해제 동작 관찰,메시지 내용이나 암호화 방식은 확정할 수 없음,29–31,docs/kakaotalk.md
+카카오톡,수신 JPG · 파일 속성과 EXIF,생성·수정 2026-05-07 18:26:34 및 조리개 F/1.7 확인,파일 생성 시각을 촬영 또는 전송 시각으로 확정할 수 없음,32–34,docs/kakaotalk.md
+한글,recentInfo.xml,한글 문서 외에 PDF와 PPTX 경로도 존재,목록만으로 해당 파일 작성 또는 편집 여부는 미확인,37–38,docs/hwp.md
+한글,문서 속성,사용한 날짜는 5월 8일이며 시각은 표시되지 않음,11:35:35 실행 건과 직접 연결할 수 없음,38–40,docs/hwp.md
+한글,자동 저장 설정,무조건 자동 저장 10분 및 쉴 때 자동 저장 10초,복구 파일 생성이나 복원 성공은 미확인,38–40,docs/hwp.md
