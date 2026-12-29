@@ -1,5 +1,7 @@
 # Windows 11 응용 프로그램 사용 흔적 분석
 
+[Notion 프로젝트 개요](https://boggy-step-812.notion.site/01-Windows-445d9a7c095e811ab6e8f13846b44332) · [조사 보고서](https://boggy-step-812.notion.site/445d9a7c095e8165a3d6fefea3cd2d26)
+
 김두현 · 디지털 포렌식 개인 실습 · 2026년 5월
 
 **프로그램이 실행된 뒤 사용자가 무엇을 했는지 어디까지 확인할 수 있을까?** Excel, Chrome, 카카오톡, 한글의 실행 기록을 조사하고, 문서 열람·다운로드·파일 저장과 관련된 흔적을 각각 확인했습니다.
